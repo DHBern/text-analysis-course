@@ -20,9 +20,9 @@ Instructor: Elena Spadini.
 | 23.10 | [Case study 1. Formal features of the variants](session06/readme.md)                      |                               | Frankestein |
 | 30.10 | [Case study 1. Zero-shot classification](session07/readme.md) |                               | Frankestein |
 | 6.11  | [Case study 1. LLM classification (few shot). BERTopic](session08/readme.md)                                |                               | Frankestein |
-| 13.11 | Case study 2. Agency and gender                                |  | TGG+ |                             |
+| 13.11 | [Case study 2. Agency and gender](session09)                                |  | TGG+ |                             |
 | 20.11 | Infoclio Conference (see below)                 |                               |
-| 4.12  | Data visualisations + Case study 2                      |  With Tommaso Elli (UniBE)                             | TGG+ |
+| 4.12  | [PCA](session11/PCA.ipynb) + Data visualisations                      |  With Tommaso Elli (UniBE)                             | TGG+ |
 | 11.12 | Case study 2                                 |                               | TGG+
 | 18.12 | Presentations                                   |                               | |
 

@@ -51,7 +51,7 @@ But their tasks are very different:
 
 Accuracy measures agreement with a ground truth, not correctness.
 
-If the ground truth comes from a model, a high score means "agrees with that model".
+The ground truth should be done (or at least corrected) manually.
 
-`gt_fake` is useful for checking that the code works to a certain extent, but not for evaluating a method.
+(`gt_fake` is useful for checking that the code works to a certain extent, but not for evaluating a method)
 

@@ -8,8 +8,8 @@ For the assignment, you prepare a **detailed plan** of your analysis.
 
 ## What the plan must contain
 
-1. **Question**: what you want to find out, and what you expect.
-2. **Corpus**: which texts, in which edition, from where, in which language and format, and how they should be cleaned. Attach the files.
+1. **Question**: what you want to find out, and, if you already have one, what is your expectation.
+2. **Corpus**: which texts, in which edition, from where, in which language and format. Attach the files.
 3. **Unit of analysis**: word, sentence, paragraph, chapter or whole text. Explain how to split the texts, and why this unit fits your question: a theme can be clear in a paragraph but mixed in a chapter.
 4. **Methods, step by step**: the order of the steps, the input and output of each one, and how one step feeds the next. 
 5. **Settings**: every choice the code depends on, such as:
