@@ -1,0 +1,117 @@
+Dimension A: Relational dynamics
+
+How are humans and robots relating to one another in this passage?
+
+No.
+
+Classification label
+
+Exact hypothesis for zero-shot classifier
+
+A1
+
+Human authority
+
+This passage depicts humans exercising control over robots.
+
+A2
+
+Robot obedience
+
+This passage depicts robots complying with human direction.
+
+A3
+
+Robot autonomy
+
+This passage depicts robots making independent decisions.
+
+A4
+
+Cooperation
+
+This passage depicts humans and robots working together toward a shared goal.
+
+A5
+
+Care
+
+This passage depicts care or concern between humans and robots.
+
+A6
+
+Trust
+
+This passage depicts respect and mutual trust between humans and robots.
+
+A7
+
+Mistrust
+
+This passage depicts suspicion or mistrust between humans and robots.
+
+A8
+
+Conflict
+
+This passage depicts disagreement or opposition between humans and robots.
+
+ 
+
+Dimension B: Understanding and adaptation
+
+How are humans and robots navigating differences in reasoning, expectations and behaviour?
+
+No.
+
+Classification label
+
+Exact hypothesis for zero-shot classifier
+
+B1
+
+Human misunderstanding
+
+This passage depicts humans misunderstanding robot reasoning or behaviour.
+
+B2
+
+Robot misunderstanding
+
+This passage depicts robots misunderstanding human intentions or instructions.
+
+B3
+
+Unexpected behaviour
+
+This passage depicts robot behaviour that surprises humans.
+
+B4
+
+Conflicting obligations
+
+This passage depicts a robot facing incompatible instructions or obligations.
+
+B5
+
+Technical intervention
+
+This passage depicts humans modifying or repairing a robot.
+
+B6
+
+Human adaptation
+
+This passage depicts humans revising their assumptions or behaviour toward robots.
+
+B7
+
+Robot adaptation
+
+This passage depicts robots adjusting their reasoning or behaviour to a situation.
+
+B8
+
+Negotiation
+
+This passage depicts humans and robots attempting to reach a shared understanding or agreement.

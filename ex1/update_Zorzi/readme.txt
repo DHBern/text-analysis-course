@@ -1,0 +1,2 @@
+Create chunks of 300 words max, that you select from the short story. The model (BERT_MNLI, see session07) takes max 1024 tokens, including premise + hypothesis, but it gets worse if you approach the limit and the model splits words into subword tokens.
+Create at least 60 chunks. Annotate them manually in a CSV, this is your ground truth. Send me the ground-truth and I will send you back the results with zero-shot and the validation against the ground truth.
